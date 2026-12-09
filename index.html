@@ -142,6 +142,34 @@ footer .flogo{display:block;width:150px;height:auto;margin:0 auto 14px}
 .bar{background:rgba(12,11,9,.97);border-top:1px solid var(--y)}
 .bar .c{background:var(--gold);color:#17120a}
 .bar .s{background:transparent;color:var(--yt)}
+
+/* ===== 밝은 테마 (2026-12-09): 흰 바탕, 남색 글씨, 금색 가는 선 포인트. 이 블록을 지우면 검정 테마로 돌아감 ===== */
+:root{--bg:#ffffff;--bg2:#f3f6fb;--line:rgba(20,33,61,.16);--ink:#14213d;--mute:#56627a;--y:#b08a3e;--yt:#8f6d27;--gold:linear-gradient(180deg,#1f3a68,#14213d)}
+body{background:var(--bg);color:var(--ink)}
+section:nth-of-type(even){background:var(--bg2)}
+header{background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+.logo b{color:var(--ink)}
+header a.call{background:var(--gold);color:#fff}
+.hero .tag{color:var(--yt);border-color:var(--y)}
+.hero h1 em,.hero h1 b{color:var(--yt)}
+.keys span{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.b-call{background:var(--gold);color:#fff}
+.b-sms{background:#fff;border:1px solid var(--ink);color:var(--ink)}
+.notice{background:#fff;border:1px solid var(--y)}
+.notice b{color:var(--yt)}
+.frame{background:#fff;border:1px solid var(--y);outline:1px solid var(--line)}
+.price,.car,.rev,.who,details,.contact a,.step,.radio label,.card,.box,.item,.feat,.scene figure{background:#fff;border:1px solid var(--line);box-shadow:0 1px 3px rgba(20,33,61,.06)}
+.price .won,.won{color:var(--ink)}
+.step:before{background:var(--gold);border:0;color:#fff}
+.rev .rt,.contact a span,.rev a{color:var(--yt)}
+.inc li:before{color:var(--y)}
+select,input,textarea{background:#fff;color:var(--ink);border:1px solid var(--line)}
+#out{background:var(--bg2);color:var(--mute)}
+summary:after{color:var(--y)}
+.bar{background:rgba(255,255,255,.98);border-top:1px solid var(--line)}
+.bar .c{background:var(--gold);color:#fff}
+.bar .s{background:#fff;color:var(--ink);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+footer{color:var(--mute)}
 </style>
 </head>
 <body>

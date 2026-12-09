@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>기업의전 | 바이어·출장객·VIP 이동</title>
+<link rel="canonical" href="https://vipcar24.github.io/">
+<meta name="claude:search" content="기업 의전 대형택시 안내 페이지. 바이어, 출장객, VIP 공항·역 픽업과 기업 견적 상담을 안내합니다. 검정 바탕에 금색 선과 명조 제목을 쓴 고급스러운 모습이고 맨 위에 하늘밴 로고가 있습니다.">
+<meta name="description" content="바이어·출장객·VIP 의전 이동. 김해공항·부산역 픽업, 항공편·열차 시간에 맞춘 배차. 스타리아 라운지 7인승 대형택시·대형밴. 기업 견적서 상담 가능.">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#1d2a40;--bg2:#253551;--line:rgba(214,178,106,.55);--ink:#ffffff;--mute:#d6deea;--y:#d9b25a;--yt:#ebc977;--gold:linear-gradient(180deg,#f6dd96 0%,#d9ae52 55%,#b8862e 100%);--kakao:#fee500}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;word-break:keep-all;padding-bottom:76px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+section{padding:44px 0}
+section:nth-of-type(even){background:var(--bg2)}
+h2{font-size:24px;line-height:1.35;margin-bottom:8px;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);margin-bottom:20px}
+header{position:sticky;top:0;z-index:20;background:rgba(29,42,64,.96);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo b{display:block;font-size:17px;color:var(--yt)}
+.logo small{display:block;font-size:11px;color:var(--mute);line-height:1.2}
+header a.call{background:var(--gold);color:#1d2a40;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px}
+.hero img{width:100%;aspect-ratio:8/9;max-height:72vh;object-fit:cover;object-position:center 40%}
+.hero .wrap{padding-top:22px;padding-bottom:34px}
+.hero .tag{display:inline-block;border:1px solid var(--line);color:var(--yt);font-size:13px;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.hero h1{font-size:30px;line-height:1.3;margin-bottom:10px;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute)}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.keys span{background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px}
+.btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;padding:13px 6px;border-radius:10px;font-size:15px}
+.b-call{background:var(--gold);color:#1d2a40}
+.b-sms{background:#fff;color:#1d2a40}
+.b-kakao{background:var(--kakao);color:#191919}
+.notice{border:2px solid var(--y);border-radius:14px;padding:18px;background:rgba(217,178,90,.08)}
+.notice b{color:var(--yt);font-size:18px;display:block;margin-bottom:6px}
+.notice ul{padding-left:18px;color:var(--mute)}
+.notice li{margin:4px 0}
+.frame{border:2px solid var(--y);outline:1px solid var(--line);outline-offset:4px;border-radius:16px;padding:22px 18px;margin:6px}
+.prices{display:grid;gap:12px}
+.price{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:16px}
+.price .t{font-weight:800;font-size:18px}
+.price .won{font-size:30px;font-weight:900;color:var(--yt);margin:2px 0}
+.price .d{color:var(--mute);font-size:14px}
+.inc{margin-top:14px;color:var(--mute);font-size:14px}
+.inc li{list-style:none;margin:3px 0}
+.inc li:before{content:"✔ ";color:var(--yt)}
+.steps{display:grid;gap:10px;counter-reset:s}
+.step{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.06);border-radius:12px;padding:14px}
+.step:before{counter-increment:s;content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1d2a40;font-weight:900;display:grid;place-items:center}
+.step b{display:block}
+.step small{color:var(--mute)}
+.cars{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.car{background:rgba(255,255,255,.06);border-radius:12px;overflow:hidden}
+.car img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.car div{padding:10px 12px}
+.car b{display:block;font-size:15px}
+.car small{color:var(--mute);font-size:13px}
+form{display:grid;gap:12px}
+label{font-weight:700;font-size:15px}
+label small{color:var(--mute);font-weight:400}
+select,input,textarea{width:100%;margin-top:5px;font:inherit;font-size:16px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#1d2a40}
+.radio{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:5px}
+.radio label{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:10px;padding:10px;font-weight:600}
+.radio input{width:auto;margin:0}
+#out{background:rgba(255,255,255,.08);border-radius:10px;padding:12px;white-space:pre-line;font-size:14px;color:var(--mute)}
+.rev{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
+.rev img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rev div{padding:14px 16px}
+.rev .rt{font-weight:800;font-size:17px;color:var(--yt)}
+.rev .rm{color:var(--mute);font-size:14px;margin:4px 0 8px}
+.rev q{display:block;font-weight:700;margin:8px 0;quotes:"“" "”"}
+.rev a{color:var(--yt);font-size:14px}
+.pic{position:relative}
+.pic .lbl{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:2px 7px;border-radius:6px}
+.scene{display:grid;gap:12px}
+.scene figure{margin:0;background:rgba(255,255,255,.06);border-radius:12px;overflow:hidden}
+.scene img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.scene figcaption{padding:10px 14px;font-weight:700}
+.scene figcaption small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+@media(min-width:760px){.scene{grid-template-columns:1fr 1fr}}
+.who{background:rgba(255,255,255,.06);border-radius:12px;padding:16px;color:var(--mute)}
+.who b{color:var(--ink)}
+details{background:rgba(255,255,255,.06);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none}
+summary:after{content:"＋";float:right;color:var(--yt)}
+details[open] summary:after{content:"－"}
+details p{padding:0 16px 14px;color:var(--mute)}
+.contact a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;font-weight:700}
+.contact a span{color:var(--yt);font-weight:800}
+footer{padding:28px 0;color:var(--mute);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--bg);border-top:1px solid var(--line)}
+.bar a{text-align:center;text-decoration:none;font-weight:800;padding:16px 4px;font-size:15px;white-space:nowrap}
+.bar .c{background:var(--gold);color:#1d2a40}
+.bar .s{background:#fff;color:#1d2a40}
+.bar .k{background:var(--kakao);color:#191919}
+@media(min-width:760px){.hero h1{font-size:38px}.cars{grid-template-columns:repeat(4,1fr)}.prices{grid-template-columns:1fr 1fr}}
+
+/* ===== 고급 테마 (2026-12-08): 검정 바탕, 샴페인 금색 가는 선, 명조 제목, 하늘밴 로고 ===== */
+:root{--bg:#0c0b09;--bg2:#15130f;--line:rgba(201,168,106,.28);--ink:#f4eee3;--mute:#b3aa9a;--y:#c9a86a;--yt:#e8d3a3;--gold:linear-gradient(180deg,#e6cf9b,#c29d5c);--serif:"Noto Serif KR","Nanum Myeongjo",serif}
+body{background:var(--bg);color:var(--ink);line-height:1.75}
+section{padding:56px 0}
+h1,h2,.hero h1{font-family:var(--serif);font-weight:600;background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--ink);-webkit-text-fill-color:currentColor;letter-spacing:-.01em}
+h2::before{content:"";display:block;width:40px;height:1px;background:var(--y);margin-bottom:16px}
+.lead{margin-top:6px}
+header{background:rgba(12,11,9,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{height:30px;width:auto;display:block}
+.logo span{border-left:1px solid var(--line);padding-left:10px}
+.logo b{font-size:13.5px;color:var(--ink);font-weight:600}
+.logo small{font-size:11px;color:var(--mute)}
+header a.call{border-radius:3px;background:var(--gold);color:#17120a;font-weight:700}
+.hero .tag{border-radius:2px;border-color:var(--y);color:var(--yt);letter-spacing:.04em}
+.hero h1 em,.hero h1 b{color:var(--yt)}
+.keys span{background:transparent;border:1px solid var(--line);border-radius:2px}
+.btn{border-radius:3px;font-weight:700}
+.b-call{background:var(--gold);color:#17120a}
+.b-sms{background:transparent;border:1px solid var(--y);color:var(--yt)}
+.notice{border:1px solid var(--y);border-radius:4px;background:rgba(201,168,106,.06)}
+.frame{border:1px solid var(--y);outline:1px solid var(--line);outline-offset:-9px;border-radius:2px;padding:30px 22px;margin:0}
+.price,.car,.rev,.who,details,.contact a,.step,.radio label,.card,.box,.item,.feat{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:3px}
+.price .won,.won{font-family:var(--serif);color:var(--yt);font-weight:700}
+.step:before{background:transparent;border:1px solid var(--y);color:var(--yt);font-family:var(--serif);font-weight:600}
+.rev .rt,.contact a span{color:var(--yt)}
+select,input,textarea{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:3px}
+select option{color:#111;background:#fff}
+#out{background:var(--bg2);border:1px solid var(--line);border-radius:3px}
+summary:after{color:var(--y)}
+footer{border-top:1px solid var(--line)}
+footer .flogo{display:block;width:150px;height:auto;margin:0 auto 14px}
+.bar{background:rgba(12,11,9,.97);border-top:1px solid var(--y)}
+.bar .c{background:var(--gold);color:#17120a}
+.bar .s{background:transparent;color:var(--yt)}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="logo"><img src="img/logo-head.png" alt="김해공항대형밴 콜센타24 로고" width="870" height="348"><span><b>기업의전</b><small>바이어 · 출장객 · VIP 이동</small></span></div>
+  <a class="call" href="tel:01020298289">전화 상담</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="pic"><img src="img/pickup.webp" alt="공항 앞에서 양복 입은 기사님이 손님을 맞는 연출 장면" width="800" height="996"><span class="lbl">연출 장면</span></div>
+  <div class="wrap">
+    <span class="tag">바이어 · 출장객 · VIP 모시기</span>
+    <h1>김해공항·부산역에서<br>귀한 손님을 모십니다</h1>
+    <p>도착 시간에 맞춰 약속한 장소에서 기다려요.<br>대형택시·대형밴·고급택시, 스타리아 라운지 7인승이에요.</p>
+    <div class="keys"><span>기업 견적서 상담 가능</span><span>24시간 상담</span><span>2열 의전석</span><span>최대 6명</span></div>
+    <div class="btns">
+      <a class="btn b-call" href="tel:01020298289">전화 상담</a>
+      <a class="btn b-sms" href="#ask">문자 상담</a>
+      <a class="btn b-kakao" href="https://pf.kakao.com/_RxhVeX/chat">카톡 상담</a>
+    </div>
+  </div>
+</section>
+
+<section id="for"><div class="wrap">
+  <div class="frame">
+    <h2>이런 분을 모셔요</h2>
+    <div class="prices">
+      <div class="price"><div class="t">해외 바이어</div><div class="d">공항에서 회사·호텔까지 모셔요</div></div>
+      <div class="price"><div class="t">출장 오신 분</div><div class="d">역·공항에서 미팅 장소까지</div></div>
+      <div class="price"><div class="t">VIP 손님</div><div class="d">2열 의전석으로 편하게</div></div>
+    </div>
+    <ul class="inc">
+      <li>기업 견적서 상담 가능</li>
+      <li>항공편·열차 시간에 맞춘 배차 상담</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="scene"><div class="wrap">
+  <h2>이렇게 모셔요</h2>
+  <p class="lead">양복 차림의 기사님이 처음부터 끝까지 정중하게 모셔요.</p>
+  <div class="scene">
+    <figure class="pic"><img src="img/incar2.webp" alt="2열 의전석에 앉은 손님께 기사님이 물을 건네는 연출 장면" width="800" height="1000" loading="lazy"><span class="lbl">연출 장면</span><figcaption>2열 의전석에서 편하게<small>넓은 의전석에 앉아 가세요. 에비앙 물도 준비해요.</small></figcaption></figure>
+    <figure class="pic"><img src="img/arrive.webp" alt="회사 정문에 도착해 기사님이 손님을 안내하는 연출 장면" width="800" height="1000" loading="lazy"><span class="lbl">연출 장면</span><figcaption>회사 정문 앞까지 정중하게<small>문을 열어 드리고 입구까지 안내해 드려요.</small></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="steps"><div class="wrap">
+  <h2>예약부터 도착까지</h2>
+  <p class="lead">출장도 방문도 편하게.</p>
+  <div class="steps">
+    <div class="step"><div><b>항공편·열차 알려주기</b><small>편명이나 열차 번호, 도착 시간을 알려 주세요.</small></div></div>
+    <div class="step"><div><b>약속한 장소에서 대기</b><small>김해공항·부산역, 도착 시간에 맞춰 기다려요.</small></div></div>
+    <div class="step"><div><b>도착지까지 모시기</b><small>회사, 호텔, 미팅 장소까지 한 번에.</small></div></div>
+    <div class="step"><div><b>이후 일정도 상담</b><small>돌아가는 길까지 함께 상담해 드려요.</small></div></div>
+  </div>
+</div></section>
+
+<section id="car"><div class="wrap">
+  <h2>타시는 차</h2>
+  <p class="lead">검정 스타리아 라운지 7인승. 기사님 빼고 최대 6명까지 타요.</p>
+  <div class="cars">
+    <div class="car"><img src="img/seat.webp" alt="2열 의전석" width="700" height="700" loading="lazy"><div><b>2열 의전석</b><small>편하게 기대어 가세요</small></div></div>
+    <div class="car"><img src="img/trunk.webp" alt="넓은 짐 공간" width="700" height="700" loading="lazy"><div><b>넉넉한 짐 공간</b><small>뒷부분이 널찍해요</small></div></div>
+    <div class="car"><img src="img/drinks.webp" alt="차 안 음료" width="700" height="700" loading="lazy"><div><b>음료 준비</b><small>에비앙 물·콜라·에너지 음료·커피</small></div></div>
+    <div class="car"><img src="img/step.webp" alt="옆문 발판" width="700" height="933" loading="lazy"><div><b>옆문 발판</b><small>타고 내리기 편해요</small></div></div>
+  </div>
+</div></section>
+
+<section id="review"><div class="wrap">
+  <h2>실제 의전 운행 후기</h2>
+  <p class="lead">네이버 블로그에 올린 실제 운행이에요.</p>
+  <div class="rev">
+    <img src="img/daedong.webp" alt="사천 대동기어 앞에 대기 중인 차량" width="800" height="1067" loading="lazy">
+    <div>
+      <div class="rt">해운대 숙소 → 사천 대동기어 → 해운대</div>
+      <div class="rm">외국인 2명 + 한국인 2명 · 기업 방문 왕복</div>
+      <p class="rm">해외 기업 관계자분들을 모시고 사천 기업 방문을 다녀왔어요. 업무를 보시는 동안 약 1시간 현장에서 기다렸다가 숙소까지 다시 모셔다 드렸어요.</p>
+      <a href="https://m.blog.naver.com/pjh0227/224482164149">후기 전체 보기 ›</a>
+    </div>
+  </div>
+  <div class="rev">
+    <img src="img/samcheonpo.webp" alt="일정 장소에 대기 중인 차량" width="800" height="1067" loading="lazy">
+    <div>
+      <div class="rt">김해공항 → 삼천포 1박 2일</div>
+      <div class="rm">일본 기업 회장님 + 비서분</div>
+      <p class="rm">비 오는 밤 10시 30분 김해공항에서 모셨어요. 다음 날 아침 7시 30분부터 일정에 맞춰 이동하고 기다렸고, 점심 식사 장소 안내 뒤 김해공항까지 모셔다 드렸어요.</p>
+      <a href="https://m.blog.naver.com/pjh0227/224490121639">후기 전체 보기 ›</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="ask"><div class="wrap">
+  <div class="frame">
+    <h2>예약 전에 알려주세요</h2>
+    <p class="lead">아래를 쓰면 문자가 자동으로 써져요.</p>
+    <form id="f" onsubmit="return false">
+      <label>픽업 장소
+        <select id="from"><option>김해공항</option><option>부산역</option><option>그 밖의 곳</option></select>
+      </label>
+      <label>항공편명·열차 번호
+        <input id="no" placeholder="예: KE1234 / KTX 101">
+      </label>
+      <label>도착 날짜와 시간
+        <input id="time" placeholder="예: 12월 20일 오후 2시">
+      </label>
+      <label>타시는 분
+        <select id="ppl"><option>1명</option><option>2명</option><option>3명</option><option>4명</option><option>5명</option><option>6명</option></select>
+      </label>
+      <label>짐 종류와 개수 <small>(없으면 비워 두세요)</small>
+        <input id="bag" placeholder="예: 캐리어 3개">
+      </label>
+      <label>도착지와 이후 일정
+        <input id="dest" placeholder="예: 창원 본사 → 저녁에 호텔">
+      </label>
+      <div><label>기업 견적서</label>
+        <div class="radio">
+          <label><input type="radio" name="est" value="필요해요">필요해요</label>
+          <label><input type="radio" name="est" value="필요 없어요" checked>필요 없어요</label>
+        </div>
+      </div>
+      <div id="out"></div>
+      <div class="btns" style="grid-template-columns:1fr 1fr">
+        <a class="btn b-sms" id="send" href="#">문자로 보내기</a>
+        <a class="btn b-call" id="copy" href="#">내용 복사</a>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+<section id="who"><div class="wrap">
+  <h2>누가 해 드리나요</h2>
+  <div class="who"><b>상담·예약·배차</b>는 전담 예약실에서,<br><b>운행</b>은 베테랑 기사님이 맡아요.</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>자주 묻는 것</h2>
+  <details><summary>견적서를 받을 수 있나요?</summary><p>네. 기업 견적서 상담이 가능해요. 예약할 때 견적서가 필요하다고 말씀해 주세요.</p></details>
+  <details><summary>비행기가 늦게 도착하면요?</summary><p>항공편명이나 열차 번호를 알려 주시면, 그 시간에 맞춰 배차를 상담해 드려요.</p></details>
+  <details><summary>김해공항·부산역 말고도 되나요?</summary><p>다른 픽업 장소도 상담해 드려요. 전화나 문자로 알려 주세요.</p></details>
+  <details><summary>요금은 얼마예요?</summary><p>픽업 장소, 도착지, 일정에 따라 달라요. 일정을 알려 주시면 상담해 드려요.</p></details>
+  <details><summary>몇 명까지 타요?</summary><p>기사님 빼고 최대 6명까지 타요.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="frame contact">
+    <h2>예약·상담</h2>
+    <p class="lead">24시간 전화 문의가 가능해요.</p>
+    <a href="tel:01020298289">전화 <span>010-2029-8289</span></a>
+    <a href="https://pf.kakao.com/_RxhVeX/chat">카카오톡 채널 <span>상담하기</span></a>
+  </div>
+</div></section>
+
+<footer><img class="flogo" src="img/logo-full.png" alt="김해공항대형밴 콜센타24 로고" width="1080" height="640" loading="lazy">기업의전 · 바이어 · 출장객 · VIP 이동<br>대형택시·대형밴·고급택시 · 010-2029-8289</footer>
+
+<nav class="bar">
+  <a class="c" href="tel:01020298289">전화 걸기</a>
+  <a class="s" href="#ask">문자상담</a>
+  <a class="k" href="https://pf.kakao.com/_RxhVeX/chat">카카오톡</a>
+</nav>
+
+<script>
+const $=id=>document.getElementById(id);
+function msg(){
+  const t=['[기업의전 예약 문의]',
+    '픽업 장소: '+$('from').value,
+    '항공편·열차: '+($('no').value||'(상담 때 말씀)'),
+    '도착 날짜·시간: '+($('time').value||'(상담 때 말씀)'),
+    '타시는 분: '+$('ppl').value,
+    '짐: '+($('bag').value||'없음'),
+    '도착지·이후 일정: '+($('dest').value||'(상담 때 말씀)'),
+    '기업 견적서: '+document.querySelector('input[name=est]:checked').value];
+  return t.join('\n');
+}
+function draw(){const m=msg();$('out').textContent=m;$('send').href='sms:01020298289?body='+encodeURIComponent(m);}
+$('f').addEventListener('input',draw);$('f').addEventListener('change',draw);draw();
+$('copy').addEventListener('click',e=>{e.preventDefault();navigator.clipboard.writeText(msg()).then(()=>{$('copy').textContent='복사됐어요';setTimeout(()=>$('copy').textContent='내용 복사',1500)});});
+</script>
+</body>
+</html>

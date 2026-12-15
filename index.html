@@ -170,6 +170,29 @@ summary:after{color:var(--y)}
 .bar .c{background:var(--gold);color:#fff}
 .bar .s{background:#fff;color:var(--ink);border-left:1px solid var(--line);border-right:1px solid var(--line)}
 footer{color:var(--mute)}
+
+/* ===== 따뜻한 밝은 테마 (2026-12-15): 아이보리·크림 바탕, 따뜻한 금색, 진한 갈색 글씨. 이 블록을 지우면 남색·흰색 테마로 돌아감 ===== */
+:root{--bg:#fffaf0;--bg2:#f8efdc;--line:rgba(166,124,52,.26);--ink:#2d2418;--mute:#6e6252;--y:#c79b4a;--yt:#8a6420;--gold:linear-gradient(180deg,#f1d899,#d6ac58);--btn:#2d2010}
+body{background:var(--bg);color:var(--ink)}
+section:nth-of-type(even){background:var(--bg2)}
+header{background:rgba(255,250,240,.96);border-bottom:1px solid var(--line)}
+header a.call,.b-call,.bar .c,.step:before{background:var(--gold);color:var(--btn);box-shadow:none}
+.b-sms,.bar .s{background:#fffdf8;color:var(--btn);border:1px solid var(--y)}
+.bar{background:rgba(255,250,240,.98);border-top:1px solid var(--line)}
+.bar .s{border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.hero{background:var(--bg)}
+.hero img{filter:brightness(1.1) saturate(1.12) contrast(.97)}
+.hero h1 em,.hero h1 b{color:var(--yt)}
+.hero .tag,.keys span{background:#fffdf8;border:1px solid var(--line);color:var(--yt)}
+.keys span{color:var(--ink)}
+.notice{background:#fffdf8;border:1px solid var(--y)}
+.frame{background:#fffdf8;border:1px solid var(--y);outline:1px solid var(--line)}
+.price,.car,.rev,.who,details,.contact a,.step,.radio label,.card,.box,.item,.feat,.scene figure{background:#fffdf8;border:1px solid var(--line);box-shadow:0 1px 4px rgba(120,86,28,.08)}
+.price .won,.won{color:var(--yt)}
+select,input,textarea{background:#fffdf8;color:var(--ink);border:1px solid var(--line)}
+#out{background:var(--bg2);color:var(--mute)}
+h2::before{background:var(--y)}
+footer{color:var(--mute);border-top:1px solid var(--line)}
 </style>
 </head>
 <body>

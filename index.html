@@ -194,6 +194,25 @@ select,input,textarea{background:#fffdf8;color:var(--ink);border:1px solid var(-
 h2::before{background:var(--y)}
 footer{color:var(--mute);border-top:1px solid var(--line)}
 </style>
+<script>
+(() => {
+  if (location.hostname !== 'vipcar24.github.io') return;
+  window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.clarity.ms/tag/zxh82ycz1r';
+  document.head.append(tag);
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href]');
+    if (!link) return;
+    let channel;
+    if (link.protocol === 'tel:') channel = 'phone';
+    else if (link.protocol === 'sms:' || link.id === 'send') channel = 'sms';
+    else if (link.hostname.endsWith('.kakao.com')) channel = 'kakao';
+    if (channel) window.clarity('event', 'contact_' + channel);
+  }, true);
+})();
+</script>
 </head>
 <body>
 
@@ -290,7 +309,7 @@ footer{color:var(--mute);border-top:1px solid var(--line)}
   <div class="frame">
     <h2>예약 전에 알려주세요</h2>
     <p class="lead">아래를 쓰면 문자가 자동으로 써져요.</p>
-    <form id="f" onsubmit="return false">
+    <form id="f" data-clarity-mask="true" onsubmit="return false">
       <label>픽업 장소
         <select id="from"><option>김해공항</option><option>부산역</option><option>그 밖의 곳</option></select>
       </label>
@@ -347,7 +366,7 @@ footer{color:var(--mute);border-top:1px solid var(--line)}
   </div>
 </div></section>
 
-<footer><img class="flogo" src="img/logo-full.png" alt="김해공항대형밴 콜센타24 로고" width="1080" height="640" loading="lazy">기업의전 · 바이어 · 출장객 · VIP 이동<br>대형택시·대형밴·고급택시 · 010-2029-8289</footer>
+<footer><img class="flogo" src="img/logo-full.png" alt="김해공항대형밴 콜센타24 로고" width="1080" height="640" loading="lazy">기업의전 · 바이어 · 출장객 · VIP 이동<br>대형택시·대형밴·고급택시 · 010-2029-8289<br>더 나은 안내를 위해 방문 분석 도구(Microsoft Clarity)를 사용해요. 화면에서 움직인 모습이 기록되며, 적는 칸의 내용은 가려져요.</footer>
 
 <nav class="bar">
   <a class="c" href="tel:01020298289">전화 걸기</a>
@@ -368,7 +387,8 @@ function msg(){
     '기업 견적서: '+document.querySelector('input[name=est]:checked').value];
   return t.join('\n');
 }
-function draw(){const m=msg();$('out').textContent=m;$('send').href='sms:01020298289?body='+encodeURIComponent(m);}
+function draw(){const m=msg();$('out').textContent=m;}
+$('send').addEventListener('click',e=>{e.preventDefault();location.href='sms:01020298289?body='+encodeURIComponent(msg());});
 $('f').addEventListener('input',draw);$('f').addEventListener('change',draw);draw();
 $('copy').addEventListener('click',e=>{e.preventDefault();navigator.clipboard.writeText(msg()).then(()=>{$('copy').textContent='복사됐어요';setTimeout(()=>$('copy').textContent='내용 복사',1500)});});
 </script>
